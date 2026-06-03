@@ -1,0 +1,1 @@
+﻿enum VaultType { decoy, real }
